@@ -1,0 +1,130 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f7f7;
+    color: #1c2b36;
+}
+header {
+    background: linear-gradient(180deg, #F3ECD0 0%, #F3ECD0 70%, #F7F3F0 100%);
+    padding-bottom: 2em;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2em 2em 0 2em;
+}
+.logo {
+    height: 38px;
+}
+.language {
+    font-size: 1em;
+    color: #666;
+}
+.hero {
+    text-align: center;
+    padding: 2.5em 1em 0 1em;
+}
+.hero h1 {
+    font-size: 2.6em;
+    font-weight: bold;
+    margin-bottom: 0.3em;
+}
+.hero p {
+    font-size: 1.1em;
+    margin-bottom: 1em;
+}
+.button-primary {
+    background: #26d07c;
+    color: #fff;
+    font-size: 1.1em;
+    padding: 0.8em 2.1em;
+    border-radius: 28px;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 2px 8px rgba(32, 67, 51, 0.08);
+}
+.money-back {
+    margin-top: 1em;
+    font-size: 0.95em;
+    color: #666;
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2em;
+    background: #fff;
+    padding: 2em;
+    margin-top: -2em;
+}
+.feature {
+    background: #fff;
+    border-radius: 18px;
+    padding: 2em 1.3em;
+    box-shadow: 0 2px 14px rgba(33, 33, 40, 0.07);
+    text-align: center;
+}
+.feature img {
+    margin-bottom: 1em;
+    height: 56px;
+}
+.benefits {
+    display: flex;
+    justify-content: space-around;
+    padding: 2em 1.5em 2em 1.5em;
+    background: #fff;
+    margin-top: 1em;
+    border-radius: 14px;
+    box-shadow: 0 2px 14px rgba(33, 33, 40, 0.04);
+}
+.benefit {
+    flex: 1;
+    text-align: center;
+    margin: 0 1em;
+}
+.benefit img {
+    height: 48px;
+    margin-bottom: 1em;
+}
+.servers {
+    text-align: center;
+    background: #faebeb;
+    padding: 3em 1em;
+    margin-top: 2em;
+}
+.servers h2 {
+    font-size: 2em;
+    margin-bottom: 1em;
+}
+.map {
+    height: 140px;
+    margin: 0 auto 2em auto;
+}
+.stats {
+    list-style: none;
+    padding: 0;
+    margin: 1em auto 1em auto;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+}
+.stats li {
+    font-size: 1.2em;
+    color: #1c2b36;
+}
+.button-link {
+    color: #26d07c;
+    text-decoration: none;
+    font-size: 1em;
+    margin-top: 1.2em;
+    display: inline-block;
+}
+@media (max-width: 900px) {
+    .features, .benefits {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        gap: 1.2em;
+        padding: 2em 0.2em;
+    }
+}
